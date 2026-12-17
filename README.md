@@ -30,7 +30,7 @@ Community test results with the nonplanar test prints (12°, 5 mm):
 | Bambu Lab X1C | Prusa MINI+ |
 | Bambu Lab X2D | |
 | Bambu Lab H2D | |
-| Flashforge AD5C | |
+| Flashforge AD5C, Creator 5 | |
 | Elegoo Centauri Carbon 2 | |
 | Elegoo Centauri Carbon 2 Combo | |
 | Prusa MK4S | |
@@ -39,6 +39,18 @@ Community test results with the nonplanar test prints (12°, 5 mm):
 | Creality K1C | |
 | Qidi Q2 | |
 | FLSun V400 | |
+
+### Flashforge Creator 5 test
+
+Tested successfully with the OrcaSlicer version provided in this repository. I used my own printer and process profiles, enabled the nonplanar option as described above, and reduced **Nonplanar top surface flow ratio** to **0.8**.
+
+![Flashforge Creator 5 nonplanar print test](images/flashforge-creator-5/creator-5-print-1.jpg)
+
+![Flashforge Creator 5 nonplanar print test](images/flashforge-creator-5/creator-5-print-2.jpg)
+
+![Flashforge Creator 5 nonplanar print test](images/flashforge-creator-5/creator-5-print-3.jpg)
+
+![Flashforge Creator 5 nonplanar print test](images/flashforge-creator-5/creator-5-print-4.jpg)
 
 **Your printer isn't listed?** Print the [Nonplanar test print](https://www.printables.com/model/1892634-nonplanar-test-print)
 **twice**: once lengthwise and once rotated by 90° (crosswise). If both print cleanly (no scraping, no marks from
